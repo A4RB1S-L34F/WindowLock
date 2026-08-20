@@ -1,0 +1,4 @@
+﻿# Binaire compile : regenere en 2 secondes avec build.bat
+MouseLock.exe
+*.pdb
+*.user
